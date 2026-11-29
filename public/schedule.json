@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "rotation": [
     "Push A",
     "Pull A",
@@ -312,6 +312,81 @@
       "date": "2026-11-27",
       "session": "Pull A",
       "status": "done"
+    },
+    {
+      "date": "2026-11-29",
+      "session": "Legs",
+      "status": "done",
+      "sets": [
+        {
+          "name": "Pendulum squat",
+          "weight": 20,
+          "reps": 10
+        },
+        {
+          "name": "Pendulum squat",
+          "weight": 30,
+          "reps": 3,
+          "note": "Failed fourth repetition"
+        },
+        {
+          "name": "Pendulum squat",
+          "weight": 20,
+          "reps": 8
+        },
+        {
+          "name": "Leg extension",
+          "weight": 50,
+          "reps": 12
+        },
+        {
+          "name": "Leg extension",
+          "weight": 55,
+          "reps": 10
+        },
+        {
+          "name": "Leg extension",
+          "weight": 55,
+          "reps": 7
+        },
+        {
+          "name": "Leg extension",
+          "weight": 40,
+          "reps": 4,
+          "note": "Drop set"
+        },
+        {
+          "name": "Seated leg curl",
+          "weight": 50,
+          "reps": 12
+        },
+        {
+          "name": "Seated leg curl",
+          "weight": 50,
+          "reps": 12
+        },
+        {
+          "name": "Seated leg curl",
+          "weight": 55,
+          "reps": 6
+        },
+        {
+          "name": "Calf raise on pendulum squat",
+          "weight": 20,
+          "reps": 20,
+          "note": "Substitute for seated calf raise; sled weight not included"
+        },
+        {
+          "name": "Calf raise on pendulum squat",
+          "weight": 20,
+          "reps": 20
+        },
+        {
+          "name": "Calf raise on pendulum squat",
+          "weight": 20,
+          "reps": 20
+        }
+      ]
     }
   ],
   "overrides": {}
