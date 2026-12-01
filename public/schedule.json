@@ -385,6 +385,11 @@
           "name": "Calf raise on pendulum squat",
           "weight": 20,
           "reps": 20
+        },
+        {
+          "name": "Hanging knee raise",
+          "reps": 15,
+          "note": "Extra abs"
         }
       ]
     }
