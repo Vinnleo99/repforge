@@ -392,6 +392,83 @@
           "note": "Extra abs"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "session": "Push B",
+      "status": "done",
+      "sets": [
+        {
+          "name": "Chest press machine",
+          "weight": 40,
+          "reps": 12
+        },
+        {
+          "name": "Chest press machine",
+          "weight": 50,
+          "reps": 8
+        },
+        {
+          "name": "Chest press machine",
+          "weight": 40,
+          "reps": 8
+        },
+        {
+          "name": "Incline chest press machine",
+          "weight": 40,
+          "reps": 6
+        },
+        {
+          "name": "Incline chest press machine",
+          "weight": 40,
+          "reps": 6
+        },
+        {
+          "name": "Lying machine chest fly",
+          "weight": 10,
+          "reps": 10
+        },
+        {
+          "name": "Seated machine chest fly",
+          "weight": 45,
+          "reps": 10
+        },
+        {
+          "name": "Shoulder press machine",
+          "weight": 40,
+          "reps": 12
+        },
+        {
+          "name": "Shoulder press machine",
+          "weight": 40,
+          "reps": 8
+        },
+        {
+          "name": "Shoulder press machine",
+          "weight": 40,
+          "reps": 6
+        },
+        {
+          "name": "Lateral raise machine",
+          "weight": 15,
+          "reps": 12
+        },
+        {
+          "name": "Lateral raise machine",
+          "weight": 15,
+          "reps": 10
+        },
+        {
+          "name": "Lateral raise machine",
+          "weight": 15,
+          "reps": 8
+        },
+        {
+          "name": "Lateral raise machine",
+          "weight": 10,
+          "reps": 6
+        }
+      ]
     }
   ],
   "overrides": {}
